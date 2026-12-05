@@ -19,7 +19,7 @@ HYDRA is an Android app that sets a custom Discord activity (Rich Presence) from
 
 ## Download
 
-Open **Releases** on this page and download the **v1.0** APK. Your phone may ask you to allow installs from your browser.
+Open **## [**⬇️ HYDRA-v1.0.apk (Latest)**](https://github.com/LOPPYDBOY/Hydra/releases/latest/download/app-debug.apk)** on this page and download the **v1.0** APK. Your phone may ask you to allow installs from your browser.
 
 ## First-time setup
 
